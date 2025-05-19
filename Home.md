@@ -7,7 +7,8 @@ Kategorija: Innovation Challenge- FIT Challenge 2025
 1. Kratki opis projekta 
 "Smart Locker" je pametni ormarić izrađen od recikliranih kućišta starih računara, koji koristi RFID tehnologiju (modul MFRC-522) za elektronsko zaključavanje i otključavanje pomoću kartice ili privjeska. Projekat ima za cilj podići svijest o važnosti reciklaže elektronskog odpada te ponuditi sigurno i inovativno riješenje ya čuvanje ličnih stvari u školskom okruženju.
 
-2. Cilj projekta Glavni cilj projekta jeste kreirati funkcionalan, ekološki prihvatljiv i siguran ormarić koji koristi moderne tehnologije, poput Arduino mikrokontrolera i RFID čitača. Korištenjem stranih PC kućišta smanjuje se količina elektronskog odpada i potiče odgovorno ponašanje prema okolišu.
+2. Cilj projekta 
+Glavni cilj projekta jeste kreirati funkcionalan, ekološki prihvatljiv i siguran ormarić koji koristi moderne tehnologije, poput Arduino mikrokontrolera i RFID čitača. Korištenjem stranih PC kućišta smanjuje se količina elektronskog odpada i potiče odgovorno ponašanje prema okolišu.
 
 3. Tehnički opis 
 Komponente korištene u projektu: 
