@@ -1,7 +1,11 @@
 SMART LOCKER- Pametni ormarić od recikliranih komponenti 
+
 Članovi tima: Šejla Ćumurija, Sara Šelo, Kenan Kajtaz, Fatih Ali Šabović, Omar Šegetalo 
+
 Mentor: Lejla Trebović 
+
 Škola: Druga gimnazija Mostar 
+
 Kategorija: Innovation Challenge- FIT Challenge 2025
 
 1. Kratki opis projekta 
